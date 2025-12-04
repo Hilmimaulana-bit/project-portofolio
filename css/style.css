@@ -1,0 +1,51 @@
+.logo-icon {    height: 75px;
+    width: 75px;
+    border-radius: 50%;
+    background-color: lightgray;
+    background-image: url(https://img.freepik.com/premium-vector/real-estate-logo-house-home-businesscompany-build-symbol-icon_1081322-338.jpg);
+    background-size: cover;
+}
+
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: darksalmon;
+}
+
+.logo-profile {height: 75px;
+    /* width: 75px;
+    background-color: lightgray; */
+    /* border-radius: 50%; */
+    justify-self: center;
+    /* background-image: url(https://picsum.photos/200/300); */
+    /* background-size: contain; */
+    margin: 20px;
+}
+
+.main-profile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pt-8 {
+    text-align: justify;
+    /* color: darkgreen; */
+    font: message-box;
+    max-width: 500px;
+    position: relative;
+    display: -webkit-inline-box;
+}
+
+.visi-misi {
+    display: flex;
+    text-align: justify;
+    color: rgb(238, 15, 82);
+    font : message-box;
+    max-width: 500px;
+    position: relative;
+    display: -webkit-inline-box;
+}
